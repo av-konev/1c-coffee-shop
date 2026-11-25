@@ -53,8 +53,8 @@
 		</Metadata>
 		<Metadata name="Language.Русский" id="27089cac-4383-4c10-94d5-7598d49bfe59" configVersion="c2badd3df3ea524f87197b8baed3c18b00000000"/>
 		<Metadata name="Report.ОстаткиНаСкладе" id="d0485316-3f9f-4a14-bddb-a52ee20a535e" configVersion="6a27ba4ac71a4d4f9cfb28344c8204d000000000"/>
-		<Metadata name="Report.ОстаткиНаСкладе.Template.ОсновнаяСхемаКомпоновкиДанных" id="f3e7d68a-821c-4f83-b02f-67923c080ee6" configVersion="bf08976a7f92dd4fa821ce24e51f123300000000"/>
-		<Metadata name="Report.ОстаткиНаСкладе.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="f3e7d68a-821c-4f83-b02f-67923c080ee6.0" configVersion="aad5fd87fcc7f641849dcf0f91d95e0600000000"/>
+		<Metadata name="Report.ОстаткиНаСкладе.Template.ОсновнаяСхемаКомпоновкиДанных" id="f3e7d68a-821c-4f83-b02f-67923c080ee6" configVersion="8df1b3ddf43cc44992fe554f3e1c216c00000000"/>
+		<Metadata name="Report.ОстаткиНаСкладе.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="f3e7d68a-821c-4f83-b02f-67923c080ee6.0" configVersion="fcf03e5f8374c74d96dc573f8b708ed800000000"/>
 		<Metadata name="Subsystem.Настройки" id="1ebecf65-3812-4244-80a1-5e66da7875aa" configVersion="a318bf97224b79419dbceda6f8ab6ccb00000000"/>
 		<Metadata name="Subsystem.Продажи" id="0b5ad077-4561-44ee-9fe5-bf9af1030238" configVersion="98f128587254c44c9a74925ac19872ff00000000"/>
 		<Metadata name="Subsystem.Продажи.CommandInterface" id="0b5ad077-4561-44ee-9fe5-bf9af1030238.1" configVersion="38974c496a8c8a42b1a450b0729f42f600000000"/>
